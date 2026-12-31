@@ -42,7 +42,7 @@ Pressing a road's emergency button switches that road to green immediately.
 
 ### Demo: Countdown and Emergency Buttons
 
-https://github.com/user-attachments/assets/f2d370f1-157b-489e-8428-2671c8bd472e
+https://github.com/user-attachments/assets/16504a47-d734-4e07-b1c8-d0ff792e349f
 
 [Download the hardware demo video](videos/demo_hardware.mp4)
 
@@ -73,7 +73,7 @@ The ESP32-S3 runs a web server on port 80. Open its IP address in a browser to c
 
 ### Demo: Web Control in Both Modes
 
-https://github.com/user-attachments/assets/c639f58e-6d98-4aa9-acdc-bb80eee3eed8
+https://github.com/user-attachments/assets/1e14adab-2326-475e-bb8f-9dea11b2b009
 
 [Download the web demo video](videos/demo_web.mp4)
 
