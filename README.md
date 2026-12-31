@@ -27,7 +27,7 @@ University mini-project, Licence 3 Electronics, USTHB (Algeria).
 |--------|----------------|
 | Green  | 9 → 3          |
 | Yellow | 2 → 0          |
-| Red    | 9 → 0          |
+| Red    | 9 → 3          |
 
 ## Emergency Priority
 
